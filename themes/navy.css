@@ -1,18 +1,29 @@
 /* Navy banner theme: used instead of academic.css (main.css only). */
+
+/* Midnight gold palette for the banner and its animation (research-anim.js reads these). */
+:root {
+  --anim-bg:      #0b1526;  /* banner background */
+  --anim-main:    #f5b700;  /* pursuers, interceptors, trails */
+  --anim-soft:    #fde68a;  /* sensors, cones, guide lines, captions */
+  --anim-light:   #fff1b8;  /* capture bursts, highlights */
+  --anim-evader:  #f8fafc;  /* evaders, targets, hider */
+  --anim-exhaust: #ffb347;  /* interceptor exhaust */
+}
+
 .hero-inst { color: rgba(255, 255, 255, 0.72); font-size: 0.98rem; margin-bottom: 1rem; }
 
-/* Midnight gold: hero background, also shown if the animation does not run. */
-.hero-section { background: #0b1526; }
+/* Banner background, also shown if the animation does not run. */
+.hero-section { background: var(--anim-bg); }
 
-/* Gold accent lines under the banner and the badge. */
+/* Accent lines under the banner and the badge. */
 .hero-section {
   border-bottom: 3px solid transparent;
-  border-image: linear-gradient(90deg, #f5b700 0%, #fff1b8 100%) 1;
+  border-image: linear-gradient(90deg, var(--anim-main) 0%, var(--anim-light) 100%) 1;
 }
 .hero-badge {
   border-bottom: 2px solid transparent;
-  border-image: linear-gradient(90deg, #f5b700 0%, #fff1b8 100%) 1;
-  color: #fde68a;
+  border-image: linear-gradient(90deg, var(--anim-main) 0%, var(--anim-light) 100%) 1;
+  color: var(--anim-soft);
 }
 
 /* Photo is a pre-cropped square (images/ps-avatar.jpg), so centre it. */
