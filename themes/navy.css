@@ -1,2 +1,19 @@
 /* Navy banner theme: used instead of academic.css (main.css only). */
 .hero-inst { color: rgba(255, 255, 255, 0.72); font-size: 0.98rem; margin-bottom: 1rem; }
+
+/* Midnight gold: hero background, also shown if the animation does not run. */
+.hero-section { background: #0b1526; }
+
+/* Gold accent lines under the banner and the badge. */
+.hero-section {
+  border-bottom: 3px solid transparent;
+  border-image: linear-gradient(90deg, #f5b700 0%, #fff1b8 100%) 1;
+}
+.hero-badge {
+  border-bottom: 2px solid transparent;
+  border-image: linear-gradient(90deg, #f5b700 0%, #fff1b8 100%) 1;
+  color: #fde68a;
+}
+
+/* Photo is a pre-cropped square (images/ps-avatar.jpg), so centre it. */
+.hero-avatar img { object-position: center; }
